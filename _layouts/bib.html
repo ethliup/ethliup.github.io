@@ -57,6 +57,12 @@
         {% endfor %}
       </div>
 
+      {% if entry.corresponding %}
+      <div class="corresponding-author">
+        Corresponding author{% if entry.corresponding contains ' and ' %}s{% endif %}: {{ entry.corresponding }}
+      </div>
+      {% endif %}
+
       <div class="periodical">
       {% if entry.type == "article" %}
         <em>{{entry.journal}}</em>
